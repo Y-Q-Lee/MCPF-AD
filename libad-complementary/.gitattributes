@@ -1,2 +1,2 @@
-# Preserve source and inventory byte identity across Windows/Linux checkouts.
+# Preserve the recorded source and manifest bytes.
 * -text
