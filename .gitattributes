@@ -1,0 +1,2 @@
+# Preserve source and inventory byte identity across Windows/Linux checkouts.
+* -text
