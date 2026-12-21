@@ -1,0 +1,253 @@
+﻿stage,seconds,stage_type,shared_bank,peak_gpu_bytes,scope,teacher_extraction_included
+f1_00__bank,333.8091322,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_00__mean_train__t7345,219.28020819999983,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_00__real__t7345,215.67543000000114,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_00__real__t7346,215.9088759999995,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_00__real__t7347,216.0933169,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_00__shuffled_train__t7345,368.5447003999998,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_01__bank,333.7447978,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_01__mean_train__t7345,219.13369720000082,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_01__real__t7345,215.96367330000066,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_01__shuffled_train__t7345,368.66026039999997,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_02__bank,333.83478000000105,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_02__mean_train__t7345,219.12437370000043,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_02__real__t7345,215.63556290000088,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_02__shuffled_train__t7345,368.52893380000023,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_03__bank,333.7130665000004,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_03__mean_train__t7345,219.85147250000227,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_03__real__t7345,215.82289010000022,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_03__shuffled_train__t7345,369.1619174000007,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_04__bank,333.9322386999993,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_04__mean_train__t7345,219.12488180000219,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_04__real__t7345,216.04468579999957,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_04__shuffled_train__t7345,368.5616370000025,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_05__bank,333.5050604999997,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_05__mean_train__t7345,219.2864527999991,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_05__real__t7345,215.07991779999793,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_05__shuffled_train__t7345,368.52034750000166,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_06__bank,333.8600436000015,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_06__mean_train__t7345,220.66761900000347,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_06__real__t7345,216.14596329999767,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_06__shuffled_train__t7345,369.23735419999866,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_07__bank,333.7715298000003,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_07__mean_train__t7345,219.53259679999974,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_07__real__t7345,216.15315199999895,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_07__shuffled_train__t7345,370.1270091000006,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_08__bank,333.73368180000034,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_08__mean_train__t7345,219.45427749999726,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_08__real__t7345,216.24094510000214,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_08__shuffled_train__t7345,369.5765683000027,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_09__bank,334.15902840000126,fits,True,3274720768,cached-feature fit+normalVAL,False
+f1_09__mean_train__t7345,219.6303145999991,fits,False,62311424,cached-feature fit+normalVAL,False
+f1_09__real__t7345,215.72291849999965,fits,False,62329856,cached-feature fit+normalVAL,False
+f1_09__shuffled_train__t7345,369.44072420000157,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_00__bank,334.04171099999803,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_00__mean_train__t7345,219.19482009999774,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_00__real__t7345,216.10190220000004,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_00__real__t7346,215.6926256000006,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_00__real__t7347,215.7652636999992,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_00__shuffled_train__t7345,367.74957789999826,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_01__bank,333.7634744999996,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_01__mean_train__t7345,219.48997729999974,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_01__real__t7345,215.80529460000253,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_01__shuffled_train__t7345,369.2303064000007,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_02__bank,333.65979300000254,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_02__mean_train__t7345,219.02515370000037,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_02__real__t7345,215.9263178000001,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_02__shuffled_train__t7345,369.979883,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_03__bank,333.70115090000036,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_03__mean_train__t7345,219.85009549999813,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_03__real__t7345,216.25691279999955,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_03__shuffled_train__t7345,369.07457019999856,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_04__bank,333.7729638000019,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_04__mean_train__t7345,219.09268220000013,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_04__real__t7345,216.00140239999746,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_04__shuffled_train__t7345,369.2193705999998,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_05__bank,333.85519289999866,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_05__mean_train__t7345,219.1211837999981,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_05__real__t7345,215.8629559000001,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_05__shuffled_train__t7345,368.7778787999996,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_06__bank,333.638794399998,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_06__mean_train__t7345,219.11282270000083,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_06__real__t7345,215.73700420000387,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_06__shuffled_train__t7345,368.6195144999947,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_07__bank,333.69462439999916,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_07__mean_train__t7345,219.2531994000019,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_07__real__t7345,215.81769009999698,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_07__shuffled_train__t7345,369.00392920000013,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_08__bank,333.84161409999797,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_08__mean_train__t7345,219.01981469999737,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_08__real__t7345,215.66786850000062,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_08__shuffled_train__t7345,369.5148795999994,fits,False,64295936,cached-feature fit+normalVAL,False
+f2_09__bank,333.7933116999993,fits,True,3274720768,cached-feature fit+normalVAL,False
+f2_09__mean_train__t7345,220.10369670000364,fits,False,62311424,cached-feature fit+normalVAL,False
+f2_09__real__t7345,216.27182190000167,fits,False,62329856,cached-feature fit+normalVAL,False
+f2_09__shuffled_train__t7345,369.839198200003,fits,False,64295936,cached-feature fit+normalVAL,False
+h1245__bank,335.0650953000004,fits,True,3274720768,cached-feature fit+normalVAL,False
+h1245__mean_train__t7345,218.40518990000055,fits,False,62311424,cached-feature fit+normalVAL,False
+h1245__real__t7345,214.75687010000001,fits,False,62329856,cached-feature fit+normalVAL,False
+h1245__shuffled_train__t7345,366.5561182000001,fits,False,64295936,cached-feature fit+normalVAL,False
+h347__bank,334.6048779,fits,True,3274720768,cached-feature fit+normalVAL,False
+h347__mean_train__t7345,218.80689930000017,fits,False,62311424,cached-feature fit+normalVAL,False
+h347__real__t7345,214.85358889999998,fits,False,62329856,cached-feature fit+normalVAL,False
+h347__shuffled_train__t7345,371.96775790000015,fits,False,64295936,cached-feature fit+normalVAL,False
+h4012__bank,334.5460889999995,fits,True,3274720768,cached-feature fit+normalVAL,False
+h4012__mean_train__t7345,220.32213460000003,fits,False,62311424,cached-feature fit+normalVAL,False
+h4012__real__t7345,214.90941009999915,fits,False,62329856,cached-feature fit+normalVAL,False
+h4012__shuffled_train__t7345,369.0026135999997,fits,False,64295936,cached-feature fit+normalVAL,False
+h4589__bank,334.3291584999997,fits,True,3274720768,cached-feature fit+normalVAL,False
+h4589__mean_train__t7345,219.49736090000079,fits,False,62311424,cached-feature fit+normalVAL,False
+h4589__real__t7345,217.3787597999999,fits,False,62329856,cached-feature fit+normalVAL,False
+h4589__shuffled_train__t7345,370.28949680000005,fits,False,64295936,cached-feature fit+normalVAL,False
+h5021__bank,333.7902754000006,fits,True,3274720768,cached-feature fit+normalVAL,False
+h5021__mean_train__t7345,219.21656460000122,fits,False,62311424,cached-feature fit+normalVAL,False
+h5021__real__t7345,215.84444579999945,fits,False,62329856,cached-feature fit+normalVAL,False
+h5021__shuffled_train__t7345,368.2981106999996,fits,False,64295936,cached-feature fit+normalVAL,False
+h5678__bank,333.7197890000007,fits,True,3274720768,cached-feature fit+normalVAL,False
+h5678__mean_train__t7345,218.93658830000095,fits,False,62311424,cached-feature fit+normalVAL,False
+h5678__real__t7345,215.76521879999927,fits,False,62329856,cached-feature fit+normalVAL,False
+h5678__shuffled_train__t7345,368.47346319999997,fits,False,64295936,cached-feature fit+normalVAL,False
+h6234__bank,333.7530349999997,fits,True,3274720768,cached-feature fit+normalVAL,False
+h6234__mean_train__t7345,219.35549730000093,fits,False,62311424,cached-feature fit+normalVAL,False
+h6234__real__t7345,215.80323189999945,fits,False,62329856,cached-feature fit+normalVAL,False
+h6234__shuffled_train__t7345,369.5222255000008,fits,False,64295936,cached-feature fit+normalVAL,False
+h6789__bank,333.7296534999987,fits,True,3274720768,cached-feature fit+normalVAL,False
+h6789__mean_train__t7345,218.6649890000008,fits,False,62311424,cached-feature fit+normalVAL,False
+h6789__real__t7345,215.77931780000108,fits,False,62329856,cached-feature fit+normalVAL,False
+h6789__shuffled_train__t7345,368.02759549999973,fits,False,64295936,cached-feature fit+normalVAL,False
+h725__bank,335.2514278999997,fits,True,3274720768,cached-feature fit+normalVAL,False
+h725__mean_train__t7345,216.55987030000006,fits,False,62311424,cached-feature fit+normalVAL,False
+h725__real__t7345,217.06784339999967,fits,False,62329856,cached-feature fit+normalVAL,False
+h725__shuffled_train__t7345,371.03534139999965,fits,False,64295936,cached-feature fit+normalVAL,False
+h7345__bank,334.3900119,fits,True,3274720768,cached-feature fit+normalVAL,False
+h7345__mean_train__t7345,219.0273374999997,fits,False,62311424,cached-feature fit+normalVAL,False
+h7345__real__t7345,212.73489599999994,fits,False,62329856,cached-feature fit+normalVAL,False
+h7345__real__t7346,215.73860199999945,fits,False,62329856,cached-feature fit+normalVAL,False
+h7345__real__t7347,215.45927780000056,fits,False,62329856,cached-feature fit+normalVAL,False
+h7345__shuffled_train__t7345,368.40647119999994,fits,False,64295936,cached-feature fit+normalVAL,False
+f1_00__bank,11.988184200003161,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_00__mean_train__t7345,7.748784499999601,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_00__real__t7345,7.736373099993216,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_00__real__t7346,7.829769700001634,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_00__real__t7347,7.911921999999322,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_00__shuffled_train__t7345,7.8841623999978765,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_01__bank,11.9429239999954,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_01__mean_train__t7345,7.9979535000020405,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_01__real__t7345,7.9517685000027996,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_01__shuffled_train__t7345,7.850154700005078,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_02__bank,12.021931199997198,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_02__mean_train__t7345,7.7733789000049,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_02__real__t7345,7.811181700002635,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_02__shuffled_train__t7345,7.886658700001135,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_03__bank,11.989582399997744,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_03__mean_train__t7345,7.796768499996688,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_03__real__t7345,7.792876499996055,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_03__shuffled_train__t7345,7.887908400000015,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_04__bank,11.942590599996038,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_04__mean_train__t7345,7.702821799997764,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_04__real__t7345,7.778803299996071,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_04__shuffled_train__t7345,7.834872400002496,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_05__bank,11.945524799994018,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_05__mean_train__t7345,7.888497500003723,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_05__real__t7345,7.710142999996606,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_05__shuffled_train__t7345,7.821238700002141,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_06__bank,11.972755499999039,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_06__mean_train__t7345,7.873365800005558,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_06__real__t7345,7.8439378999974,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_06__shuffled_train__t7345,7.845927299997129,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_07__bank,11.975228900002548,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_07__mean_train__t7345,7.910387900003116,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_07__real__t7345,7.912921700000879,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_07__shuffled_train__t7345,7.8514477999997325,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_08__bank,11.991498000003048,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_08__mean_train__t7345,7.771388799999841,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_08__real__t7345,7.772041600001103,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_08__shuffled_train__t7345,7.8573306999969645,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_09__bank,11.978501100005815,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f1_09__mean_train__t7345,7.749796199997945,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f1_09__real__t7345,7.84556860000157,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f1_09__shuffled_train__t7345,7.8534272000033525,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_00__bank,11.980939499997476,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_00__mean_train__t7345,7.90229410000029,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_00__real__t7345,7.7503298000010545,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_00__real__t7346,7.814275400000042,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_00__real__t7347,7.8670581999977,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_00__shuffled_train__t7345,7.80698940000002,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_01__bank,11.92335119999916,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_01__mean_train__t7345,7.869885100000829,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_01__real__t7345,7.849741500001983,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_01__shuffled_train__t7345,7.823279999996885,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_02__bank,11.94424330000038,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_02__mean_train__t7345,7.867275299999164,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_02__real__t7345,7.873999499999627,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_02__shuffled_train__t7345,7.750409400003264,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_03__bank,11.960567000001902,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_03__mean_train__t7345,7.9152220000032685,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_03__real__t7345,7.810357299997122,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_03__shuffled_train__t7345,7.783230699998967,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_04__bank,11.941293899995799,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_04__mean_train__t7345,7.858663500002876,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_04__real__t7345,7.847662499996659,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_04__shuffled_train__t7345,7.732087299998966,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_05__bank,11.946010899999237,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_05__mean_train__t7345,7.854496300002211,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_05__real__t7345,7.863131600002816,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_05__shuffled_train__t7345,7.797634200003813,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_06__bank,11.954880499994033,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_06__mean_train__t7345,7.776340800002799,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_06__real__t7345,7.816518399995402,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_06__shuffled_train__t7345,7.7458843999993405,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_07__bank,11.97466269999859,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_07__mean_train__t7345,7.80322580000211,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_07__real__t7345,7.773516200002632,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_07__shuffled_train__t7345,7.916054499997699,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_08__bank,11.947640899998078,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_08__mean_train__t7345,7.7526986000011675,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_08__real__t7345,7.828830200000084,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_08__shuffled_train__t7345,7.820132400003786,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_09__bank,11.969009299995378,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+f2_09__mean_train__t7345,7.750076299998909,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+f2_09__real__t7345,7.717517299999599,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+f2_09__shuffled_train__t7345,7.862266299998737,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h1245__bank,11.969297700001334,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h1245__mean_train__t7345,7.995524099998875,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h1245__real__t7345,7.750134599999001,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h1245__shuffled_train__t7345,7.838197899996885,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h347__bank,11.964917099998274,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h347__mean_train__t7345,7.9959288999962155,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h347__real__t7345,7.966598400002113,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h347__shuffled_train__t7345,7.836193099996308,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h4012__bank,12.027119400001538,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h4012__mean_train__t7345,7.847914800004219,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h4012__real__t7345,7.8010066999995615,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h4012__shuffled_train__t7345,7.921068000003288,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h4589__bank,11.98016820000339,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h4589__mean_train__t7345,7.825528499997745,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h4589__real__t7345,7.790005099996051,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h4589__shuffled_train__t7345,7.96279610000056,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h5021__bank,11.969022099998256,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h5021__mean_train__t7345,7.912470500006748,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h5021__real__t7345,7.802662699999928,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h5021__shuffled_train__t7345,7.911919400001352,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h5678__bank,12.02046110000083,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h5678__mean_train__t7345,7.957114900003944,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h5678__real__t7345,7.8789315999965766,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h5678__shuffled_train__t7345,7.772986899995885,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h6234__bank,12.029762000005576,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h6234__mean_train__t7345,7.8953191000036895,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h6234__real__t7345,7.9155290000053355,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h6234__shuffled_train__t7345,7.84855129999778,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h6789__bank,11.938264299998991,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h6789__mean_train__t7345,7.736864300000889,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h6789__real__t7345,7.957279899994319,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h6789__shuffled_train__t7345,7.864727899999707,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h725__bank,11.979573000004166,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h725__mean_train__t7345,7.774476599995978,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h725__real__t7345,7.816720699993311,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h725__shuffled_train__t7345,7.875739800001611,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h7345__bank,11.986196099998779,branch_scores,True,378229760,frozen VAL reproduction + TEST scoring,False
+h7345__mean_train__t7345,7.904998899997736,branch_scores,False,58010112,frozen VAL reproduction + TEST scoring,False
+h7345__real__t7345,7.738606200000504,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h7345__real__t7346,7.865800199993828,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h7345__real__t7347,7.948975100000098,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False
+h7345__shuffled_train__t7345,7.855331700004172,branch_scores,False,58020864,frozen VAL reproduction + TEST scoring,False

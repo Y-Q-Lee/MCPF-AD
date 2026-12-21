@@ -1,0 +1,16 @@
+﻿method,metric,n_overlapping_folds,mean,fold_sd_descriptive,minimum,maximum,inference
+conservative_lambda_0.00,auroc,11,0.8420045894795796,0.07082370294343913,0.7233589087809037,0.9402985074626866,descriptive; folds overlap and reuse entities
+conservative_lambda_0.00,ap,11,0.8631232827747609,0.06466714740541461,0.7267809884845264,0.9442150684905952,descriptive; folds overlap and reuse entities
+conservative_lambda_0.00,fpr95,11,0.5500368769305374,0.2038092481627682,0.1791044776119403,0.8125,descriptive; folds overlap and reuse entities
+conservative_lambda_0.00,fixed_fpr,11,0.06958549927607714,0.07910630510787668,0.0,0.21875,descriptive; folds overlap and reuse entities
+conservative_lambda_0.00,fixed_recall,11,0.46011399029909406,0.24005863933866534,0.08333333333333333,0.8,descriptive; folds overlap and reuse entities
+conservative_lambda_0.25,auroc,11,0.8462219045791716,0.06915834311179384,0.7421142369991475,0.9455797933409873,descriptive; folds overlap and reuse entities
+conservative_lambda_0.25,ap,11,0.8642030957475744,0.0630892614133641,0.7418356888762927,0.9494314346325109,descriptive; folds overlap and reuse entities
+conservative_lambda_0.25,fpr95,11,0.5311713856934864,0.1969726636989193,0.14925373134328357,0.7777777777777778,descriptive; folds overlap and reuse entities
+conservative_lambda_0.25,fixed_fpr,11,0.10180649932131569,0.10668406570360932,0.0,0.32653061224489793,descriptive; folds overlap and reuse entities
+conservative_lambda_0.25,fixed_recall,11,0.45935724702145,0.2873168750569638,0.06944444444444445,0.8428571428571429,descriptive; folds overlap and reuse entities
+conservative_lambda_0.50,auroc,11,0.8301234235447421,0.08880470908772083,0.7136752136752137,0.9508610792192882,descriptive; folds overlap and reuse entities
+conservative_lambda_0.50,ap,11,0.8501090533881093,0.07357856219970044,0.7501143132165979,0.956865394011885,descriptive; folds overlap and reuse entities
+conservative_lambda_0.50,fpr95,11,0.5520049332182982,0.2526752863295086,0.13432835820895522,0.8472222222222222,descriptive; folds overlap and reuse entities
+conservative_lambda_0.50,fixed_fpr,11,0.1552727909822463,0.24553463735961628,0.0,0.8163265306122449,descriptive; folds overlap and reuse entities
+conservative_lambda_0.50,fixed_recall,11,0.4475420926249859,0.33246875174023255,0.014285714285714285,1.0,descriptive; folds overlap and reuse entities

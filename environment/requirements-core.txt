@@ -1,0 +1,8 @@
+# Versions reported by the completed research server. Installation not revalidated locally.
+numpy==2.5.2
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+tqdm==4.70.1
+torch==2.5.1+cu118
+torchvision==0.20.1+cu118

@@ -1,0 +1,17 @@
+﻿part,batch_start,batch_n,sample_key,exact_fp16_tokens,max_abs
+train,0,2,10_streak/normal/S02,True,0.0
+train,0,2,10_streak/normal/S03,True,0.0
+train,98,2,4_unevenness/normal/G28,True,0.0
+train,98,2,4_unevenness/normal/G29,True,0.0
+train,196,1,9_crack/normal/Q35,True,0.0
+val,0,2,10_streak/normal/S13,True,0.0
+val,0,2,10_streak/normal/S17,True,0.0
+val,26,2,4_unevenness/normal/G18,True,0.0
+val,26,2,4_unevenness/normal/H01,True,0.0
+val,54,1,9_crack/normal/Q33,True,0.0
+test,0,2,1_wrinkling/anomaly/A01,True,0.0
+test,0,2,1_wrinkling/anomaly/B02,True,0.0
+test,246,2,8_debonding/anomaly/P08,True,0.0
+test,246,2,8_debonding/anomaly/P09,True,0.0
+test,490,2,9_crack/normal/Q31,True,0.0
+test,490,2,9_crack/normal/Q34,True,0.0

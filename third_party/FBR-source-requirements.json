@@ -1,0 +1,16 @@
+{
+  "author_commit": "20326241da0cbd0859b208b2821c2ec456e97b94",
+  "upstream_file_sha256": {
+    "src/fbr/models/bicma.py": "4391737e284a4d09b4b7995920f688d18fcce6b555f03d4ed25bc438a8a32853",
+    "src/fbr/models/sgaf.py": "b8ec76b61d4b8eb68b9804eabd412d39e41aab038d04003a841a221d803fd9cf",
+    "src/fbr/models/mmcr.py": "817289fb2f64227db7c90919c791e09fa727edee3384a653f3cfd4f8e09b2a27",
+    "src/fbr/models/fbr.py": "56e004ee3eedea6bff13261f9df73f3493413f6719fb2041dc2ea938b7584e33",
+    "src/fbr/engine/trainer.py": "4a0217d895119d7439ef85d0f9bebdceb00a919903a9c3b4c49e82746ab12270",
+    "src/fbr/engine/evaluator.py": "0aeddea9d27743eb7dc4881e6c7d529d70329ed56e3a59383fc5eb74fe066e5e",
+    "configs/base.yaml": "2d3d62ffb5413d31a770a881c4c35f58ea898d9dc45d97d8af3527a34b014371",
+    "LICENSE": "8eb70fa78ea9c4de357e1f332cd1943a674d3fbe19b7ed5abe8737daf78f5bc3"
+  },
+  "adapter_utf8_sha256": "c07aa2d59969203015ab12b8d04c5406d410ed3ac5da2ab1ee93a956542fc18e",
+  "adapter_lines": 333,
+  "note": "Original restricted payload is not included. Supply the original FBR_ADAPTER_SOURCE.py from the server FBR run, under the upstream license."
+}

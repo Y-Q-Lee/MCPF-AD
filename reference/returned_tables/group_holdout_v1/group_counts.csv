@@ -1,0 +1,12 @@
+﻿group,normal_n,anomaly_n,total_n
+1_wrinkling,38,38,76
+2_particle,31,34,65
+3_pit,35,37,72
+4_unevenness,34,31,65
+5_barefoil,30,30,60
+6_scratch,37,35,72
+7_polarity,34,35,69
+8_debonding,38,20,58
+9_crack,35,35,70
+10_streak,33,35,68
+11_pinhole,16,53,69

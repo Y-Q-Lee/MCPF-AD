@@ -1,0 +1,11 @@
+﻿method,metric,n_overlapping_folds,mean,fold_sd_descriptive,minimum,maximum,inference
+DA-Core,auroc,11,0.8420045894795796,0.07082370294343913,0.7233589087809037,0.9402985074626866,descriptive; overlapping folds and reused entities
+DA-Core,ap,11,0.8631232827747609,0.06466714740541461,0.7267809884845264,0.9442150684905952,descriptive; overlapping folds and reused entities
+DA-Core,fpr95,11,0.5500368769305374,0.2038092481627682,0.1791044776119403,0.8125,descriptive; overlapping folds and reused entities
+DA-Core,fixed_fpr,11,0.06958549927607714,0.07910630510787668,0.0,0.21875,descriptive; overlapping folds and reused entities
+DA-Core,fixed_recall,11,0.46011399029909406,0.24005863933866534,0.08333333333333333,0.8,descriptive; overlapping folds and reused entities
+MCPF-AD,auroc,11,0.8301234235447421,0.08880470908772083,0.7136752136752137,0.9508610792192882,descriptive; overlapping folds and reused entities
+MCPF-AD,ap,11,0.8501090533881093,0.07357856219970044,0.7501143132165979,0.956865394011885,descriptive; overlapping folds and reused entities
+MCPF-AD,fpr95,11,0.5520049332182982,0.2526752863295086,0.13432835820895522,0.8472222222222222,descriptive; overlapping folds and reused entities
+MCPF-AD,fixed_fpr,11,0.1552727909822463,0.24553463735961628,0.0,0.8163265306122449,descriptive; overlapping folds and reused entities
+MCPF-AD,fixed_recall,11,0.4475420926249859,0.33246875174023255,0.014285714285714285,1.0,descriptive; overlapping folds and reused entities

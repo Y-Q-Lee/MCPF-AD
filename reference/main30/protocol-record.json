@@ -1,0 +1,87 @@
+{
+  "plan_id": "ef8f6cdd0e1f2239ac4af79635a0011eac4e96e1cf0434da3b5c3628109bd0b0",
+  "protocol": {
+    "version": "libad-complementary-v1",
+    "historical_split_seeds": [
+      347,
+      725,
+      1245,
+      4012,
+      4589,
+      5021,
+      5678,
+      6234,
+      6789,
+      7345
+    ],
+    "new_family_seeds": [
+      20261123,
+      20261124
+    ],
+    "partitions_per_family": 10,
+    "train_seed": 7345,
+    "extra_train_seeds": [
+      7346,
+      7347
+    ],
+    "repeat_partitions": [
+      "h7345",
+      "f1_00",
+      "f2_00"
+    ],
+    "conditions": [
+      "real",
+      "shuffled_train",
+      "mean_train"
+    ],
+    "repeat_conditions": [
+      "real"
+    ],
+    "epochs": 50,
+    "batch_size": 8,
+    "lr_start": 0.001,
+    "lr_end": 1e-05,
+    "weight_decay": 0.0001,
+    "normalization_seed": 7345,
+    "shuffle_seed": 271828,
+    "bank_seed": 42,
+    "strict_determinism": true,
+    "normal_train_count": 197,
+    "normal_val_count": 55,
+    "normal_test_count": 109,
+    "anomaly_test_count": 383,
+    "threshold_quantile": 0.95,
+    "threshold_quantile_method": "linear",
+    "alarm_rule": ">=",
+    "checkpoint": "last",
+    "methods": [
+      "dacore",
+      "xvis",
+      "raw_max",
+      "robust_mean",
+      "robust_max",
+      "ecdf_max"
+    ],
+    "val_reload_tolerance": 1e-06,
+    "ecdf_rule": "right-continuous count(reference<=score)/n; no tail extrapolation",
+    "score_direction": "higher is more anomalous; historical DA-Core score_samples orientation retained"
+  },
+  "scope": "All744 source entities;197 normalTRAIN,55 normalVAL,492TEST incl383 anomalies per partition",
+  "training_control": "real/shuffledTRAIN/constantTRAINmean; validation/test use own X except mean condition",
+  "historical_parity": "membership preserved; strict backend v1 refits, not a claimed bitwise replay of historical scores",
+  "original_plan_sha256": "0eba094fe828fc7f6c84d287aab4171136d9aa60aefd5c5868f027a05dcc4235",
+  "original_primary_contrast": "real/robust_max vs real/dacore",
+  "cache_sha256": {
+    "normal_cache/index.json": "1260844ffd5f78addc5e3e34993ed3dca2e15763798ef96c907d9e4d86d2c55f",
+    "normal_cache/train_vis_a.npy": "56a4f8e0f3ce706ef3dd7aa1828ace5693669cb66b86b91f849dd7dddc1b1d03",
+    "normal_cache/train_vis_b.npy": "8c9a8e635a86ed1bdde4d6fdd8ccedc7caf9854b708c83ee6e4edc0f4a1911ef",
+    "normal_cache/train_xray_l.npy": "0f96c8dbf760a7bd9e9b765a283a7fffeebccc19dc00858f29d6de50d9222a89",
+    "normal_cache/val_vis_a.npy": "43da80e94655def6f8560efeb4856d4042cb0031ca3c30441509d854ed175edc",
+    "normal_cache/val_vis_b.npy": "1942eeae2a01948f30b2ff40844cd0684fea8b54cf19cac00ce4359972460856",
+    "normal_cache/val_xray_l.npy": "fab8467a320920069265ba7d69d48581fd6fbf5228c2bc94a36fddcd6b89a91a",
+    "test_cache/index.json": "c58f151686b71a8d1bdeaac1931069015578f632039cb4a087669932b7a04c40",
+    "test_cache/test_vis_a.npy": "3a25c7e78c6d85bdd73a92c087d90da11b866f05176103ce06729c529895142c",
+    "test_cache/test_vis_b.npy": "344508c303324eadb04c0f740fd387e3c32f4dd1e9bf0b1c70ade33db7b39576",
+    "test_cache/test_xray_l.npy": "fb6a6566829edbab999577f5745e42830c6ae56bc8d87f8eb2e07c41c5c48f52"
+  }
+}

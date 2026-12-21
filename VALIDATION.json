@@ -1,0 +1,20 @@
+{
+  "status": "static_checks_passed",
+  "python_ast_files": 43,
+  "json_files": 19,
+  "original_source_hashes_matched": 36,
+  "powershell_files_parsed": 3,
+  "matched_supplemental_runner_hashes": 4,
+  "server_experiments_executed_for_this_package": false,
+  "model_imports_executed": false,
+  "training_executed": false,
+  "inference_executed": false,
+  "metric_or_fusion_evaluation_executed": false,
+  "independent_review": "same-family, read-only, provisional",
+  "notes": [
+    "PowerShell parsed separately by the packaging shell.",
+    "Full original data/weights/cache/runtime and raw-to-paper parity not validated locally.",
+    "FBR author payload excluded; external source prerequisite documented.",
+    "Original primary contrast metadata and manuscript mean-fusion focus differ; disclosure retained."
+  ]
+}

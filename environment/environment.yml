@@ -1,0 +1,8 @@
+name: mcpf_ad
+channels:
+  - defaults
+dependencies:
+  - python=3.12.15
+  - pip
+# Install the explicitly pinned CUDA wheels and packages using README commands.
+# This file deliberately does not download models or dataset files.

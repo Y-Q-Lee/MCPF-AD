@@ -1,0 +1,34 @@
+[
+  {
+    "script": "run_libad_fps_conditional30.py",
+    "run": "fps_conditional30_v1",
+    "recorded_sha256": "05f560a1bf0100f03bd2164b629a1c4bf756ca12e6adf3afd3750a1b7029708b",
+    "actual_sha256": "05f560a1bf0100f03bd2164b629a1c4bf756ca12e6adf3afd3750a1b7029708b",
+    "identical": true,
+    "note": "copied source bytes"
+  },
+  {
+    "script": "run_mcpf_head_mechanism_onefile.py",
+    "run": "head_mechanism30",
+    "recorded_sha256": "a3bf041edf73e830de9c572a2b9d1eacd7a6763aac99a22b9338057cb470d2c3",
+    "actual_sha256": "a3bf041edf73e830de9c572a2b9d1eacd7a6763aac99a22b9338057cb470d2c3",
+    "identical": true,
+    "note": "copied source bytes"
+  },
+  {
+    "script": "run_libad_global_local30_onefile.py",
+    "run": "global_local30_v1",
+    "recorded_sha256": "1b26ef5179bef899c30e146332e60e9ac7aed39acdab62f532d1849ca3598699",
+    "actual_sha256": "1b26ef5179bef899c30e146332e60e9ac7aed39acdab62f532d1849ca3598699",
+    "identical": true,
+    "note": "copied source bytes"
+  },
+  {
+    "script": "benchmark_libad_execution30_complete_onefile.py",
+    "run": "dacore_mcpf_cost30_complete_v2",
+    "recorded_sha256": "946e357f73f3c9135219cb2d3cc545df3ebb23c66fd74a8d5d39aa6a0ff203c2",
+    "actual_sha256": "946e357f73f3c9135219cb2d3cc545df3ebb23c66fd74a8d5d39aa6a0ff203c2",
+    "identical": true,
+    "note": "copied source bytes"
+  }
+]

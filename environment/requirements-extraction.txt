@@ -1,0 +1,7 @@
+# Actual recorded server versions, not the stale <5 constraint in the frozen engine.
+transformers==5.13.0
+huggingface_hub==1.33.0
+tokenizers==0.22.2
+safetensors==0.8.0
+tifffile==2026.10.15
+pillow==12.3.0

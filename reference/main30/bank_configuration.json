@@ -1,0 +1,29 @@
+{
+  "f_coreset": 0.05,
+  "coreset_eps": 0.9,
+  "random_state": 0,
+  "norm_mode": "scalar",
+  "dist_method": "l2",
+  "coreset_device": "cuda",
+  "coreset_dtype": "fp32",
+  "distance_device": "cuda",
+  "distance_chunk_size": 256,
+  "topk_ratio": 0.01,
+  "image_score_method": "max",
+  "n_reweight": 3,
+  "target_size": [
+    640,
+    512
+  ],
+  "blur": false,
+  "density_enable": false,
+  "density_k": 16,
+  "density_alpha": 0.25,
+  "density_tau": -1.0,
+  "density_eps": 1e-06,
+  "density_chunk_size": 128,
+  "density_tau_sample_size": 4096,
+  "coreset_selection_method": "density_fps",
+  "coreset_density_weight": 0.7,
+  "coreset_density_mode": "mul"
+}

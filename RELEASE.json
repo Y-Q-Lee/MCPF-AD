@@ -1,0 +1,17 @@
+{
+  "name": "MCPF-AD",
+  "version": "public-source-1",
+  "date": "2026-12-16",
+  "manuscript": "User supplied second draft",
+  "paper_method": "real/robust_mean",
+  "source_plan_id": "ef8f6cdd0e1f2239ac4af79635a0011eac4e96e1cf0434da3b5c3628109bd0b0",
+  "historical_source_files_verified": 36,
+  "public_dispatcher_server_run": false,
+  "validation": "static only; see VALIDATION.json",
+  "weights_included": false,
+  "data_included": false,
+  "features_included": false,
+  "trained_models_included": false,
+  "fbr_author_source_included": false,
+  "github_published": false
+}

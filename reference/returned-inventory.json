@@ -1,0 +1,405 @@
+[
+  {
+    "run": "complementary30_fix2",
+    "files": [
+      {
+        "path": "job_plan.csv",
+        "sha256": "b5538bb8f140c0807eaaa06b4be524d9d64d766bd42ecedcf4fb22bbd33d6f09"
+      },
+      {
+        "path": "tables/bank_storage.csv",
+        "sha256": "54eac41709484c43024a2068e4a7d6b02daa83d4b7ddde76ce8e07c1624f47c6"
+      },
+      {
+        "path": "tables/class30_summary.csv",
+        "sha256": "82d3d440377ec63ab173f71558e5ffb4ff3d375f5c4a12f16fe7a7638db75515"
+      },
+      {
+        "path": "tables/convergence_diagnostics.csv",
+        "sha256": "f6f6b61538091f2df2d87b5ba3906c880f810ef7f26820603cc5cc820e89186b"
+      },
+      {
+        "path": "tables/head_costs.csv",
+        "sha256": "fc58409a7339027445fc173920d9ab1b54493f6a9756169f75c3b3f6204da36d"
+      },
+      {
+        "path": "tables/main30_summary.csv",
+        "sha256": "a5f415ed682c01bed8733a56c1a2ff22e04a6c0337354c7cb8130a04a03e97d5"
+      },
+      {
+        "path": "tables/paired_deltas_vs_dacore.csv",
+        "sha256": "9f01980f56900920e494af2fa11ca5fe0e72a34bf3203f52b8934dce766be612"
+      },
+      {
+        "path": "tables/paired_win_tie_loss.csv",
+        "sha256": "04819091b4f864426b8cbc99c65d1ee5d29c806f511db88e7091e6b73076be5b"
+      },
+      {
+        "path": "tables/per_run_metrics.csv",
+        "sha256": "ed44de79dd83fa16afe63009f1ed6683503fc5d2b570fe7b1ed34f26c8a0f964"
+      },
+      {
+        "path": "tables/stage_timings.csv",
+        "sha256": "ec2b733be21a3dfdf5c25ecdb677900a0a1f5e02d80c9c51f6911fb803998e8d"
+      },
+      {
+        "path": "tables/training_seed_repeats.csv",
+        "sha256": "35fd09b4112bf4120b50b92c845ec84989e779193f6726c7a4808f0f51790fcc"
+      },
+      {
+        "path": "suite_complete.json",
+        "sha256": "416fea9d4fbb528e8a58e7627e5b4cce087c372319674a90d79220a3e70677bc",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "mean_supplement_v1",
+    "files": [
+      {
+        "path": "job_plan.csv",
+        "sha256": "e7ef78e593fd01d6afe41f43c632c528f91d46d66e636052ed20cdab37ba5a9e"
+      },
+      {
+        "path": "tables/capacity_costs.csv",
+        "sha256": "32fc2c763cb4a2a9a2fec80f1a4313c1e9f7a17aabef8ebe6ccb95c5f61de988"
+      },
+      {
+        "path": "tables/capacity_paired_delta_pp.csv",
+        "sha256": "f66e6f7830f7515c6b66b880e87cdfe38d2a4bc7b6e97b8c208050cec2ce1653"
+      },
+      {
+        "path": "tables/capacity_within_partition.csv",
+        "sha256": "556d6b69dccd4b5c3157677f012c06845700b0f44c178f4617a2082cc0558082"
+      },
+      {
+        "path": "tables/class_summary.csv",
+        "sha256": "d510bf7653ecbf1030d325272efde66f03e26b96f103eb1c520a0bef3dfb7ec5"
+      },
+      {
+        "path": "tables/per_run.csv",
+        "sha256": "64c504cf0a702a11a63a4ba7895b059785c9efa52b233f873d7c2c7f1cbe49f9"
+      },
+      {
+        "path": "tables/summary.csv",
+        "sha256": "81320113d779e883f7606cd352f03e13acd5fedb635cf7d293cc400d4374cda0"
+      },
+      {
+        "path": "supplement_complete.json",
+        "sha256": "235ca5b33cdc1a62014669b9646cbdc8652dae488f6a5155ed7c0e673f0e6df6",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "fps_conditional30_v1",
+    "files": [
+      {
+        "path": "alarm_transitions.csv",
+        "sha256": "0ed89dc3c98d40437d3a93412b6e49a6799e9497f7dae5468ee0cae763e31e27"
+      },
+      {
+        "path": "fusion_gain_difference_pp.csv",
+        "sha256": "5a514816fca2039eee2b8f84f3276edda34b04fe8d9fa321e8c2d597e9527fa1"
+      },
+      {
+        "path": "paired_deltas_pp.csv",
+        "sha256": "4ddd47155294fa4d80c3c3b53d94e94718514bb7bf048512d63ca0c6cede8449"
+      },
+      {
+        "path": "paired_delta_summary.csv",
+        "sha256": "a0e27df2283a59cc5ac9da5badc11d6df3e74f345ae4452ef713eb6d06356a60"
+      },
+      {
+        "path": "per_partition_metrics.csv",
+        "sha256": "0d6ea1bf93c3018f995bc21f6e076fd802398d0273cc72c3bde7f11886dffbdb"
+      },
+      {
+        "path": "summary_percent.csv",
+        "sha256": "0624c97bcac4178a4ce7cd86363c2796b665997f6719a67256d1809d383d3949"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "9ef9c211e4f6a5675af0d27c41c92a5e2b657a61b5051d11c9aad23fd62c89e3",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "baselines30_fps_padim64_v1",
+    "files": [
+      {
+        "path": "comparison30_percent.csv",
+        "sha256": "ae42659aa822b0089c1d96eba1d425ec025157648eaf1d3c39a626df28a21e70"
+      },
+      {
+        "path": "paired_delta_vs_dacore_pp.csv",
+        "sha256": "bc6522ed8d1121a0c22447fc6b87aa1b3d7bf5c3fad2253b53e30d8ab826e140"
+      },
+      {
+        "path": "per_partition.csv",
+        "sha256": "5cf9feaa933820a5eed6c7786c26f0c32e95b970486bcc503a0f8dc51e8fda6d"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "b47b82938d5d1d3d6ae98dbe30c86369cc7a1e5e05b5e3375f83acc6ade7d4fa",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "baselines30_padim_r18_v1",
+    "files": [
+      {
+        "path": "comparison30_percent.csv",
+        "sha256": "025cba3c7ca343c4edab460a99a5485e48f929daf6eee79fae8d3236c1dc46e4"
+      },
+      {
+        "path": "paired_delta_vs_dacore_pp.csv",
+        "sha256": "d937ad706fc5f4ef93c6b30e1e92ab26ee9d822931ed1ec68e76938c3ac88458"
+      },
+      {
+        "path": "per_partition.csv",
+        "sha256": "269cad79306199712149b2cdeb2cfca7f29affd7bcfab1632371fce48f573cee"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "fdf1d278d74bba692d67c9b6fe426edc79c091bed492d7b845fbbc607fcb6765",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "cfm30_v1",
+    "files": [
+      {
+        "path": "paired_differences_pp.csv",
+        "sha256": "aa1a5155438679a6ff565cd06847c6634522cdd28a1e50af8860a90b503a865c"
+      },
+      {
+        "path": "per_partition.csv",
+        "sha256": "a1d4f2f35ad21bb7289befcdd25448639a1dd8873099c393d55bca7061a76b90"
+      },
+      {
+        "path": "summary30_percent.csv",
+        "sha256": "f54916975a2840f80a15748b066024acdb09a54f20e45cd433b866658d4f8013"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "fe1abdd04ce5d4498cc446740361f7defaa5cd8ff2cdab229adc02ea77cc430f",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "fbr30_v1",
+    "files": [
+      {
+        "path": "paired_differences_pp.csv",
+        "sha256": "4a133fee9121d25c3379e1c7da8e4ae61f9c26346caffcb3f5e795f6913ea0fa"
+      },
+      {
+        "path": "per_partition.csv",
+        "sha256": "63576e3bfbe66ce47d63785d8428cebb5217ed0278e12454aae670de9512cc39"
+      },
+      {
+        "path": "summary30_percent.csv",
+        "sha256": "fa5eb00328240f409ad18d34152d2ad33be680df7dd5786bbbf2b197c8ee36b7"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "05a2986f2f755a99b7526201e1344499dde780afe85e11b56220750ea44c9488",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "global_local30_v1",
+    "files": [
+      {
+        "path": "normal_val_spatial_probe.csv",
+        "sha256": "eaf9e21a5cdc141caf3ec7556f29aa1972e9eecba1ac4ee53486008d0a0b27bf"
+      },
+      {
+        "path": "paired_delta_local_minus_global_pp.csv",
+        "sha256": "aad07d0ac761ca836dd5cc592c558073d46a0c765b08a112cfd0f39715039a88"
+      },
+      {
+        "path": "per_partition.csv",
+        "sha256": "81ad11402a16b4df5057fe80dc9693970749095fa79937dd3c9aa336f23ae44b"
+      },
+      {
+        "path": "summary30_percent.csv",
+        "sha256": "fc730e2c44a2adbc6c6fe0e5a86792c590d034b4b6adb03c1fe51bbaf8631069"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "c7a1bf8c107f40277ead4977ecd75d6a1d2ceb0ba4e0cbd9b1cbce2e955bc717",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "head_mechanism30",
+    "files": [
+      {
+        "path": "normal_val_spatial_probe.csv",
+        "sha256": "d83eeb894c4a410bfe42d8bb6a6b1c44775511bd1fd4f32e712d87e19503bb85"
+      },
+      {
+        "path": "paired_delta_replicate_minus_zeros_pp.csv",
+        "sha256": "d73ec31235a9aa348ef489e00911b84a9d4b7961640b90bfe9d11d4d08eb062e"
+      },
+      {
+        "path": "per_partition.csv",
+        "sha256": "8a2107d1df7b8fb23c1923adab42074c6830638863b46061fb36804d01bb3bf0"
+      },
+      {
+        "path": "summary30_percent.csv",
+        "sha256": "dcd6181623b1c9c1cd3becbb4791bd1f61216827951ade9cfc89055a60e2e37e"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "66909f0c046870d9e9e80f90a7cc31b9a1d187288bac2db093c41278c1a75b32",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "group_holdout_v1",
+    "files": [
+      {
+        "path": "fold_counts.csv",
+        "sha256": "72c3d3785b67fe2cdf9316f73f514e7e11003bdb9e550c0ba15224b4f25e1a0f"
+      },
+      {
+        "path": "group_counts.csv",
+        "sha256": "04499bfe2bb408facacbe346cacd095a7441257fa8c46f68b7f97c9b9329f5c6"
+      },
+      {
+        "path": "per_fold_metrics.csv",
+        "sha256": "0e421c02998c0b8e2e8ff96dfe30f4c4ad0bec5bd31e745850fa532de87d2f4d"
+      },
+      {
+        "path": "per_group_metrics.csv",
+        "sha256": "31e9fccb9e16178245e89643fc164fdc713c3aaeadd23179e6be629006fb621e"
+      },
+      {
+        "path": "summary.csv",
+        "sha256": "962e28edfdaaf8c1266f3615746d146787211f80438fb61b972061af4df19fa3"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "b9edf12978d9457c2233d61baafc73c665ca06bf516f67cdf167e97e3b9442f7",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "group_holdout_calibration_audit_v1",
+    "files": [
+      {
+        "path": "calibration_reconstruction.csv",
+        "sha256": "fb340c99818df2aeaaa8cf460403895cee9a71567c2f589be55d5bef66536964"
+      },
+      {
+        "path": "feature_normalization_shift.csv",
+        "sha256": "2ec3878319fc54bcf88853b0121387583c3e9c64ff920d2762b699082aa7c54b"
+      },
+      {
+        "path": "fold_branch_metrics.csv",
+        "sha256": "068132b74d6293652501841fdaefe38f1f84ad8c63e72b4347e42480f15f2af9"
+      },
+      {
+        "path": "group_branch_metrics.csv",
+        "sha256": "1b29b65173484284a67b5d3a7c7cc631fdef5098f64ae04c42164cae04a79cce"
+      },
+      {
+        "path": "heldout_normal_recalibration_counterfactual.csv",
+        "sha256": "cc83377174181e0e2def3f4577a705896d5624ab99abb37b5dc3c14801b95abb"
+      },
+      {
+        "path": "normal_distribution_shift.csv",
+        "sha256": "56d1812ef16e3855a3be3182cabf2a99395d6b363c21c2e5ec32409acf3ff5ef"
+      }
+    ]
+  },
+  {
+    "run": "conservative_fusion_group_v1",
+    "files": [
+      {
+        "path": "paired_deltas_vs_dacore.csv",
+        "sha256": "70d1ef573826d1695a931334bf0de355299a36613227c2f35d894fd2379a813a"
+      },
+      {
+        "path": "per_fold_metrics.csv",
+        "sha256": "c4124b08375dac93a73b58225e1bb8236bfe8fb0216d915988c01dd9f86e4f9a"
+      },
+      {
+        "path": "summary.csv",
+        "sha256": "facba2dafe8d14b1bb50e6330da6681bd47f1a14d3cd06545a00559fcc72f082"
+      },
+      {
+        "path": "run_receipt.json",
+        "sha256": "eecaca478dad02108f8284a1d26fc5c738b0119e7c954bfe4474a84a9c5a4298",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "xray_misalignment_group_v5",
+    "files": [
+      {
+        "path": "original_batch_feature_probes.csv",
+        "sha256": "b7494cbe49fbe23bda9b12fc8d8e9adf91665e403d8ad0fd765bdc12621846b2"
+      },
+      {
+        "path": "per_fold_stress.csv",
+        "sha256": "f894f56594b163ee6243b6b06ccc1f76c2cc511948f164c8c5141756a2aa949d"
+      },
+      {
+        "path": "summary_stress.csv",
+        "sha256": "55796cf2c02032c9790779f68df1c420c25457010c5eeabc4e2b1e42ea5ddf2b"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "9805a73f1185585430cb2e5b1c103379e4d895042c747525666f2813ec89d7db",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  },
+  {
+    "run": "dacore_mcpf_cost30_complete_v2",
+    "files": [
+      {
+        "path": "paired_execution_equivalence30.csv",
+        "sha256": "e3c56fb573ceaae0e7083fa126d3c3531a78c91836301355eb5f3db8503e6adb"
+      },
+      {
+        "path": "paired_overhead30.csv",
+        "sha256": "63d60ba92efd259ccd5617859c15ac148e411cc0392823770e905404c1269ab8"
+      },
+      {
+        "path": "per_partition_cost.csv",
+        "sha256": "99c2b23008d3fc5108cb5acfbb8df00431e1b94c8e48fd8252f0cc9b8797780c"
+      },
+      {
+        "path": "table6_cost_comparison30.csv",
+        "sha256": "f4fdcf5174a6a30a6447f3e545f36453fc874833b4761e207be4c3e4078204b5"
+      },
+      {
+        "path": "timings_memory_raw.csv",
+        "sha256": "e79077227809b1a6832ca86ff132748efef59396fdd04f26651038d27886c9de"
+      },
+      {
+        "path": "timing_vs_memory_pass30.csv",
+        "sha256": "14d846271be4a7ab1f895278415ca1ea5bd6a634ab37e899a87f4ddf8e7f1de2"
+      },
+      {
+        "path": "complete.json",
+        "sha256": "51c045a31e570c60212331bdfced3760f80e7326b386d8e2561e167a7b951024",
+        "note": "receipt fingerprint; original full run not redistributed"
+      }
+    ]
+  }
+]
