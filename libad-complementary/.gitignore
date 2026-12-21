@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+configs/*.local.json
+artifacts/
+outputs/
+*.pt
+*.npy
+*.npz
+*.joblib
+
