@@ -1,0 +1,6 @@
+# Base cached-feature queue. Exact executed versions exported in environment.freeze.txt.
+numpy>=1.24
+torch>=2.5,<2.6
+scikit-learn>=1.3
+joblib>=1.3
+tqdm>=4.65

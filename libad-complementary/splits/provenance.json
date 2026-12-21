@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed347.csv",
+      "sha256": "394850bdef8bb2740432fa725184787d2722551d0d77504d9e6e8da4243b2bdd"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed725.csv",
+      "sha256": "46c910a0e01ef2ffd6c95e55139a7f7b938dc0fcb15a03ddb538090636e20607"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed1245.csv",
+      "sha256": "941d5aef5e8b792785a567bd8dd8d3e0d9d5a5770c21950e918f5adeab75d56f"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed4012.csv",
+      "sha256": "f1bfd388cf296e6e931d210c8a852d17ac85b0abd6cf47638447e713942a26a8"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed4589.csv",
+      "sha256": "b7c343f0afbc62a5c29b418c1e692ed72ec762eaf2658fd31abc9bfbb5c31cda"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed5021.csv",
+      "sha256": "87c2400db95c534c24d5c39af8e5ce9ab1b799476d484cb2396234fdff95fda2"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed5678.csv",
+      "sha256": "1c3559f51c2875b85ad922d80f2f7d957ca0763a36e6360c24d1bf5fab41ae98"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed6234.csv",
+      "sha256": "1646fe22a3e480d37e68488fd61054e78d441f3eae04fa179ae3ec6ab63cf5a2"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed6789.csv",
+      "sha256": "7e167bb91ef01b5a645c3f6fc9f0325006ec135d57aeb85932c3278b78d649f9"
+    },
+    {
+      "file": "historical/LIBAD_normal70base_val15normal_seed7345.csv",
+      "sha256": "24da062ef2cbddee0da7a33d57e3482d9b8de07d3bc52c28c374832488921240"
+    }
+  ],
+  "anchor": "saved safe492 h7345 head TRAIN/VAL order",
+  "anchor_source_sha256": "133fa57d6a5b78a241a02830e5997daf12b03eced20912c19a81057150f62c21",
+  "note": "entity identifiers only; no raw images; preserve attribution to LIBAD"
+}

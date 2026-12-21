@@ -1,0 +1,6 @@
+{
+  "dataset_root": "D:/LIBAD_FromScratch/dataset/LIBAD",
+  "weights_dir": "D:/ElectrodeResearch/weights/dinov3_vits16",
+  "cache_root": "D:/LIBAD_FromScratch/cache/complementary_raw_v1",
+  "batch_size": 2
+}

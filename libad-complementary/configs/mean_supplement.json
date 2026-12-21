@@ -1,0 +1,15 @@
+{
+  "version": "mean-supplement-v1",
+  "capacity_partitions": ["h7345", "f1_00", "f2_00"],
+  "train_seeds": [7345, 7346, 7347],
+  "hidden_widths": [48, 96, 192],
+  "reference_width": 96,
+  "threshold_quantiles": [0.9, 0.925, 0.95, 0.975, 0.99],
+  "reference_quantile": 0.95,
+  "conditions": ["real", "shuffled_train", "mean_train"],
+  "epochs": 50,
+  "selection": "No TEST-based selection. Keep width96, equal-weight mean, q0.95 as primary method.",
+  "scope": "Post-hoc supplementary robustness analysis after original TEST results were observed; not independent confirmation.",
+  "new_fits": 18,
+  "new_output_only": true
+}

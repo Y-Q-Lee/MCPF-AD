@@ -1,0 +1,7 @@
+include README.md LICENSE RELEASE.json references.bib
+include requirements*.txt
+recursive-include configs *.json
+recursive-include scripts *.py *.ps1
+recursive-include splits *.csv *.json
+recursive-include vendor *.py *.json LICENSE*
+recursive-include tests *.py

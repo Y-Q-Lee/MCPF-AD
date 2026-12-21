@@ -1,0 +1,6 @@
+{
+  "normal_cache": "D:/LIBAD_FromScratch/cache/complementary_raw_v1/normal",
+  "test_cache": "D:/LIBAD_FromScratch/cache/complementary_raw_v1/test",
+  "historical_split_dir": "splits/historical",
+  "output": "D:/LIBAD_FromScratch/outputs/complementary30_raw_v1"
+}

@@ -1,0 +1,5 @@
+-r requirements.txt
+torchvision>=0.20,<0.21
+transformers>=4.56,<5
+tifffile
+safetensors

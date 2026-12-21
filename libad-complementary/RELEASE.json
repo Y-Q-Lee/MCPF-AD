@@ -1,0 +1,7 @@
+{
+  "version": "public-source-1",
+  "status": "frozen engine packaged; public dispatcher statically checked, server replay pending",
+  "original_source_files_preserved": 36,
+  "paper_method": "real/robust_mean",
+  "public_readme": "../README.md"
+}
